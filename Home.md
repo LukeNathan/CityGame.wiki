@@ -11,3 +11,7 @@ Here is where I post daily updates about the status of the project
 ## Friday, April 17
 
 Today I finished planning and made this GitHub repository to put my code. Actual work on the project will be started soon.
+
+## Tuesday, April 21
+
+Today we went over our websites for Criterions A and B and discussed each other's websites. We also went over what to put in the wikis. We then went over other features of GitHub such as edit history.
