@@ -18,4 +18,4 @@ Today we went over our websites for Criterions A and B and discussed each other'
 
 ## Thursday, April 23
 
-Today I started working on the program. In class we discussed future plans for how we will go about developing our programs as well as our use of class time.
+Today I started working on the program. I started by making the main menu, whose code is on the repository. In class we discussed future plans for how we will go about developing our programs as well as our use of class time.
