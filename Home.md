@@ -15,3 +15,7 @@ Today I finished planning and made this GitHub repository to put my code. Actual
 ## Tuesday, April 21
 
 Today we went over our websites for Criterions A and B and discussed each other's websites. We also went over what to put in the wikis. We then went over other features of GitHub such as edit history.
+
+## Thursday, April 23
+
+Today I started working on the program. In class we discussed future plans for how we will go about developing our programs as well as our use of class time.
