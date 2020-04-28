@@ -19,3 +19,7 @@ Today we went over our websites for Criterions A and B and discussed each other'
 ## Thursday, April 23
 
 Today I started working on the program. I started by making the main menu, whose code is on the repository. In class we discussed future plans for how we will go about developing our programs as well as our use of class time.
+
+## Tuesday, April 28
+
+Yesterday in class we further discussed our plans, as we were told to get started on our programs. Today, I completed the first scene of the game, the menu. It is still a work in progress, though it should look similar to what the final product will be. It is very simple, with two buttons, one to quit and one to start
