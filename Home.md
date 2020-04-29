@@ -23,3 +23,7 @@ Today I started working on the program. I started by making the main menu, whose
 ## Tuesday, April 28
 
 Yesterday in class we further discussed our plans, as we were told to get started on our programs. Today, I completed the first scene of the game, the menu. It is still a work in progress, though it should look similar to what the final product will be. It is very simple, with two buttons, one to quit and one to start
+
+## Wednesday, April 29
+
+Today in class we looked at some examples of wikis as well as other projects, so we could get a sense of what ours should look like. After class, I remade my wiki moving more detailed versions of the daily updates to their own pages, while keeping summaries here. I also further worked on my project
