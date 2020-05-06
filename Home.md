@@ -27,3 +27,7 @@ Yesterday in class we further discussed our plans, as we were told to get starte
 ## Wednesday, April 29
 
 Today in class we looked at some examples of wikis as well as other projects, so we could get a sense of what ours should look like. After class, I remade my wiki moving more detailed versions of the daily updates to their own pages, while keeping summaries here. I also further worked on my project
+
+## Friday, May 1
+
+Today was a work period, so I used my time to create a movement system for my game. There is still no art, as the character is just a black box. The character can move left and right with the arrow keys, and can jump with the space bar. Next class I plan to code in ladders
