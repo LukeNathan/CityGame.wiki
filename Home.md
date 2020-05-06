@@ -6,7 +6,7 @@ CityGame is a game made for a grade 10 coding project. The player goes around di
 
 # Daily Updates
 
-Here is where I post daily updates about the status of the project
+Here is where I post daily updates about the status of the project. More detailed versions of these updates can be accessed through the sidebar
 
 ## Friday, April 17
 
