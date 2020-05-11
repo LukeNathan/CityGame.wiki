@@ -35,3 +35,7 @@ Today was a work period, so I used my time to create a movement system for my ga
 ## Tuesday, May 5
 
 Today was asynchronous because it was parent-teacher interviews, though I took it upon myself to work on my project independently. I managed to create and program in the functions for a ladder, so now the player can climb ladders, jump, and move side to side for movement. Next class I plan to implement parallax scrolling, so the level can go on forever
+
+## Thursday, May 7
+
+Today I decided to use class time to try and implement parallax scrolling. This is when the foreground and the character move while the background stays still so the level can go on infinitely. I had some difficulties doing it though I did manage to complete it and it does work. Next class I plan to start working on the actual levels, as I am done all the game functionality I planned on including at the start
