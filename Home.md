@@ -39,3 +39,7 @@ Today was asynchronous because it was parent-teacher interviews, though I took i
 ## Thursday, May 7
 
 Today I decided to use class time to try and implement parallax scrolling. This is when the foreground and the character move while the background stays still so the level can go on infinitely. I had some difficulties doing it though I did manage to complete it, though with a workaround. Next class I plan to start working on the actual levels, as I am done all the game functionality I planned on including at the start
+
+## Monday, May 11
+
+Today was another work period. I decided that since I was finished with the code that I would start finding/creating the art for the game. I wanted to start with the art for the first level, which I decided would be a village in the forest to represent the agriculture/hunter gatherer era of human settlements. I was able to find a tileset to use for this.
