@@ -38,4 +38,4 @@ Today was asynchronous because it was parent-teacher interviews, though I took i
 
 ## Thursday, May 7
 
-Today I decided to use class time to try and implement parallax scrolling. This is when the foreground and the character move while the background stays still so the level can go on infinitely. I had some difficulties doing it though I did manage to complete it and it does work. Next class I plan to start working on the actual levels, as I am done all the game functionality I planned on including at the start
+Today I decided to use class time to try and implement parallax scrolling. This is when the foreground and the character move while the background stays still so the level can go on infinitely. I had some difficulties doing it though I did manage to complete it, though with a workaround. Next class I plan to start working on the actual levels, as I am done all the game functionality I planned on including at the start
