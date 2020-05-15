@@ -43,3 +43,7 @@ Today I decided to use class time to try and implement parallax scrolling. This 
 ## Monday, May 11
 
 Today was another work period. I decided that since I was finished with the code that I would start finding/creating the art for the game. I wanted to start with the art for the first level, which I decided would be a village in the forest to represent the agriculture/hunter gatherer era of human settlements. I was able to find a tileset to use for this.
+
+## Wednesday, May 13
+
+Today was not good for the progress of the game. For some reason, when I went on Unity to work on my project, the entirety of the first level was deleted, even though I had saved multiple times. What's even weirder is that all of the assets (sprites) that I had made were in the assets folder, as well as all the code, which was up to date. I spent the rest of this day trying to get the game back to what it was before.
