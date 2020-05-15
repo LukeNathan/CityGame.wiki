@@ -2,7 +2,8 @@ Welcome to the CityGame wiki!
 
 # About
 
-CityGame is a game made for a grade 10 coding project. The player goes around different cities throughout time to explore their evolution, from ancient Egypt to industrial London. It is a platforming game, mixed with educational elements at the end of each level
+CityGame is a game made for a grade 10 coding project. The player goes around different cities throughout time to explore their evolution, from ancient Egypt to industrial London. It is a platforming game, mixed with educational elements at the end of each level.
+The numbering of the pages is only to keep them in order of date, they don't mean anything.
 
 # Daily Updates
 
