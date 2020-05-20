@@ -1,6 +1,7 @@
 Welcome to the CityGame wiki!
 
-**# PROGRESS CHECK VIDEO: LEVEL 1 SHOWCASE**
+# PROGRESS CHECK VIDEO: LEVEL 1 SHOWCASE:
+
 https://www.youtube.com/watch?v=4GCor0yJjpI&feature=youtu.be
 
 # About
