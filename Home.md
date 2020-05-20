@@ -56,3 +56,7 @@ Today was not good for the progress of the game. For some reason, when I went on
 ## Friday, May 15
 
 Today's goal was simple, to finally finish building level 1, which I did. In order to do this I had to find a couple sprites for the houses, trees, and other background objects. I was able to easily find tree sprites, but I wasn't able to find sprites for houses. So, I decided to make my own, and they stand out a lot, though they serve their purpose. Next time I work on the project I plan on starting work on level 2.
+
+## Wednesday, May 20
+
+Today I worked on the second level and was able to finish it. I had to create a lot of different sprites for houses as I was unable to find pre-made art. I was able to find a desert background as well as a tileset. I also had to do a bit of research on Egyptian city layouts to model my level around, and I think I did a pretty good job. The level is both longer and more difficult than level 1, as it is actually based on a real location.
