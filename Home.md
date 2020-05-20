@@ -48,3 +48,7 @@ Today was another work period. I decided that since I was finished with the code
 ## Wednesday, May 13
 
 Today was not good for the progress of the game. For some reason, when I went on Unity to work on my project, the entirety of the first level was deleted, even though I had saved multiple times. What's even weirder is that all of the assets (sprites) that I had made were in the assets folder, as well as all the code, which was up to date. I spent the rest of this day trying to get the game back to what it was before.
+
+## Friday, May 15
+
+Today's goal was simple, to finally finish building level 1, which I did. In order to do this I had to find a couple sprites for the houses, trees, and other background objects. I was able to easily find tree sprites, but I wasn't able to find sprites for houses. So, I decided to make my own, and they stand out a lot, though they serve their purpose. Next time I work on the project I plan on starting work on level 2.
