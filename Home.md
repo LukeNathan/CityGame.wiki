@@ -1,5 +1,8 @@
 Welcome to the CityGame wiki!
 
+**# PROGRESS CHECK VIDEO: LEVEL 1 SHOWCASE**
+https://www.youtube.com/watch?v=4GCor0yJjpI&feature=youtu.be
+
 # About
 
 CityGame is a game made for a grade 10 coding project. The player goes around different cities throughout time to explore their evolution, from ancient Egypt to industrial London. It is a platforming game, mixed with educational elements at the end of each level.
