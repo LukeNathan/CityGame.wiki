@@ -60,3 +60,7 @@ Today's goal was simple, to finally finish building level 1, which I did. In ord
 ## Wednesday, May 20
 
 Today I worked on the second level and was able to finish it. I had to create a lot of different sprites for houses as I was unable to find pre-made art. I was able to find a desert background as well as a tileset. I also had to do a bit of research on Egyptian city layouts to model my level around, and I think I did a pretty good job. The level is both longer and more difficult than level 1, as it is actually based on a real location.
+
+## Thursday, May 21
+
+Today I only did a little bit of work, but I did a little bit of programming that was necessary for the game to function. Previously, if you fell off the level or got stuck, you would have to restart the entire game, but I added code that would allow you to restart the level by pressing 'R.'
