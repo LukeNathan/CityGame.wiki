@@ -64,3 +64,7 @@ Today I worked on the second level and was able to finish it. I had to create a 
 ## Thursday, May 21
 
 Today I only did a little bit of work, but I did a little bit of programming that was necessary for the game to function. Previously, if you fell off the level or got stuck, you would have to restart the entire game, but I added code that would allow you to restart the level by pressing 'R.'
+
+## Friday, May 22
+
+Today was the day I decided to finally finish the project. I completed the third and final level, added the explanation paragraphs and the end of each level, added code to control scene management, such as making the menu buttons work and configuring the teleporters. Finally I added functionality to automatically restart the game when you fall into a river in level 1 or 2.
