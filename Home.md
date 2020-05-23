@@ -1,8 +1,10 @@
 Welcome to the CityGame wiki!
 
-# PROGRESS CHECK VIDEO: LEVEL 1 SHOWCASE:
+# [DOWNLOAD](https://www.dropbox.com/s/szxkg2n21nnmxjq/FullCityGame.unitypackage?dl=0)
 
-https://www.youtube.com/watch?v=4GCor0yJjpI&feature=youtu.be
+# Full game showcase video
+
+https://www.youtube.com/watch?v=hAZlSegwtzk&feature=youtu.be
 
 # About
 
@@ -15,8 +17,6 @@ Press the left and right arrow keys to move<br>
 Press space bar to jump<br>
 Press up and down arrow keys to climb and descend a ladder<br>
 Press R to restart level<br>
-
-# [DOWNLOAD](https://www.dropbox.com/s/szxkg2n21nnmxjq/FullCityGame.unitypackage?dl=0)
 
 # Daily Updates
 
