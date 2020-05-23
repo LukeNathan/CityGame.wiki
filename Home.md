@@ -9,6 +9,13 @@ https://www.youtube.com/watch?v=4GCor0yJjpI&feature=youtu.be
 CityGame is a game made for a grade 10 coding project. The player goes around different cities throughout time to explore their evolution, from ancient Egypt to industrial London. It is a platforming game, mixed with educational elements at the end of each level.
 The numbering of the pages is only to keep them in order of date, they don't mean anything.
 
+# Controls
+
+Press the left and right arrow keys to move
+Press space bar to jump
+Press up and down arrow keys to climb and descend a ladder
+Press R to restart level
+
 # Daily Updates
 
 Here is where I post daily updates about the status of the project. More detailed versions of these updates can be accessed through the sidebar
