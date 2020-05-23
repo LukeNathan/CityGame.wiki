@@ -11,10 +11,10 @@ The numbering of the pages is only to keep them in order of date, they don't mea
 
 # Controls
 
-Press the left and right arrow keys to move
-Press space bar to jump
-Press up and down arrow keys to climb and descend a ladder
-Press R to restart level
+Press the left and right arrow keys to move<br>
+Press space bar to jump<br>
+Press up and down arrow keys to climb and descend a ladder<br>
+Press R to restart level<br>
 
 # Daily Updates
 
