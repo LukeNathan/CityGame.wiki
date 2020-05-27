@@ -1,6 +1,9 @@
 Welcome to the CityGame wiki!
 
-# [DOWNLOAD](https://www.dropbox.com/s/szxkg2n21nnmxjq/FullCityGame.unitypackage?dl=0)
+# [GAME DOWNLOAD] (https://www.dropbox.com/s/an78uy0eyvg9oyt/CityGameBuild.app.zip?dl=0)
+# [ASSETS DOWNLOAD](https://www.dropbox.com/s/szxkg2n21nnmxjq/FullCityGame.unitypackage?dl=0)
+
+Download the first package, game download, to get the application to immediately play. Download the second package, the assets, to view all of the game's assets in the Unity editor. You must have Unity installed to use this.
 
 # Full game showcase video
 
